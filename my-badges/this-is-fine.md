@@ -4,7 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/ydb-platform/ydb-js-sdk/pull/543">#543</a>: Refactor CI/CD workflows
 - <a href="https://github.com/ydb-platform/ydb-js-sdk/pull/546">#546</a>: Configure independent package publishing after alpha
 
 
