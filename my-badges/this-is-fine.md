@@ -4,7 +4,7 @@
 
 Pull requests:
 
-- <a href="https://github.com/ydb-platform/ydb-js-sdk/pull/546">#546</a>: Configure independent package publishing after alpha
+- <a href="https://github.com/ydb-platform/ydb-dotnet-sdk/pull/590">#590</a>: Update slo
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

@@ -82,5 +82,12 @@
     "desc": "I have one public key",
     "body": "",
     "image": "https://my-badges.github.io/my-badges/public-keys-1.png"
+  },
+  {
+    "id": "this-is-fine",
+    "tier": 0,
+    "desc": "I merged a PR with failing checks",
+    "body": "Pull requests:\n\n- <a href=\"https://github.com/ydb-platform/ydb-dotnet-sdk/pull/590\">#590</a>: Update slo",
+    "image": "https://my-badges.github.io/my-badges/this-is-fine.png"
   }
 ]
